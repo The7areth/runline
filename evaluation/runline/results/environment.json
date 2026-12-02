@@ -1,0 +1,16 @@
+{
+  "appId": "runline",
+  "fixtureHash": "7c403b03f3b16e462a5859e59627d4b7d597002ede576f347dc206015dcfa68d",
+  "revision": "f2521967f0763eb8e1282bdd582a38112cdd4c16",
+  "model": "qwen2.5:7b",
+  "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "quantization": "Q4_K_M",
+  "ollamaVersion": "0.40.18",
+  "cpu": "Apple M5",
+  "gpu": "Apple M5",
+  "ramBytes": 17179869184,
+  "acceleratorMemory": "unified",
+  "os": "Darwin Kernel Version 27.2.0: Wed Oct 14 23:48:06 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T8142",
+  "coldLoadMs": 4582.834292,
+  "warmupTotalMs": 11167.7365
+}

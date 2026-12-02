@@ -1,0 +1,2412 @@
+{
+  "model": "qwen2.5:7b",
+  "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "warmups": [
+    {
+      "elapsedMs": 1825.6926660000001,
+      "mode": "ai"
+    }
+  ],
+  "rows": [
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 1,
+      "elapsedMs": 5021.419708,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 5,
+      "elapsedMs": 5026.323833,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 2,
+      "elapsedMs": 5027.319791,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 4,
+      "elapsedMs": 5027.70975,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 3,
+      "elapsedMs": 5028.570292,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 6,
+      "elapsedMs": 5010.848792,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 7,
+      "elapsedMs": 5008.290207999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 10,
+      "elapsedMs": 5016.526249999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 9,
+      "elapsedMs": 5018.086957999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 8,
+      "elapsedMs": 5019.230457999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 11,
+      "elapsedMs": 5010.769583000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 12,
+      "elapsedMs": 5016.890165999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 13,
+      "elapsedMs": 5008.677458999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 14,
+      "elapsedMs": 5011.185250000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 15,
+      "elapsedMs": 5011.667209000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 16,
+      "elapsedMs": 5011.1155,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 17,
+      "elapsedMs": 5011.104791000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 20,
+      "elapsedMs": 5013.952917000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 19,
+      "elapsedMs": 5015.164333000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 18,
+      "elapsedMs": 5018.626875000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 21,
+      "elapsedMs": 5010.492290999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 22,
+      "elapsedMs": 5009.712708999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 23,
+      "elapsedMs": 5007.513375000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 25,
+      "elapsedMs": 5008.486708,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 24,
+      "elapsedMs": 5010.787166000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 26,
+      "elapsedMs": 5010.366000000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 27,
+      "elapsedMs": 5010.392791999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 28,
+      "elapsedMs": 5010.262750000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 30,
+      "elapsedMs": 5009.854208000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 29,
+      "elapsedMs": 5018.997000000003,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 31,
+      "elapsedMs": 5010.031625,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 32,
+      "elapsedMs": 5009.580875,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 33,
+      "elapsedMs": 5007.70275,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 34,
+      "elapsedMs": 5013.444207999997,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 35,
+      "elapsedMs": 5007.6729170000035,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 36,
+      "elapsedMs": 5009.815833000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 37,
+      "elapsedMs": 5010.349374999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 38,
+      "elapsedMs": 5008.742249999996,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 39,
+      "elapsedMs": 5009.763124999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 40,
+      "elapsedMs": 5009.046042000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 41,
+      "elapsedMs": 5011.131207999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 42,
+      "elapsedMs": 5010.255292000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 43,
+      "elapsedMs": 5009.222916999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 44,
+      "elapsedMs": 5009.454874999996,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 45,
+      "elapsedMs": 5009.4052079999965,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 46,
+      "elapsedMs": 5008.911207999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 47,
+      "elapsedMs": 5008.301417000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 48,
+      "elapsedMs": 5012.388625,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 50,
+      "elapsedMs": 5009.462874999997,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 49,
+      "elapsedMs": 5010.333292000003,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 51,
+      "elapsedMs": 5015.429916999994,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 52,
+      "elapsedMs": 5009.275541999996,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 54,
+      "elapsedMs": 5011.382875000003,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 53,
+      "elapsedMs": 5019.815458999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 55,
+      "elapsedMs": 5020.490375000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 56,
+      "elapsedMs": 5015.476917,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 57,
+      "elapsedMs": 5023.648582999995,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 59,
+      "elapsedMs": 5016.699042,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 58,
+      "elapsedMs": 5018.043791999997,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 60,
+      "elapsedMs": 5008.800208000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 61,
+      "elapsedMs": 5008.855750000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 62,
+      "elapsedMs": 5008.105540999997,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 63,
+      "elapsedMs": 5006.139250000007,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 65,
+      "elapsedMs": 5012.29166699999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 64,
+      "elapsedMs": 5012.989500000003,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 66,
+      "elapsedMs": 5008.639457999991,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 67,
+      "elapsedMs": 5006.346208000003,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 68,
+      "elapsedMs": 5006.625958999997,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 69,
+      "elapsedMs": 5006.447749999992,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 70,
+      "elapsedMs": 5007.607541999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 71,
+      "elapsedMs": 5012.845000000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 72,
+      "elapsedMs": 5008.114084000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 73,
+      "elapsedMs": 5010.603707999995,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 74,
+      "elapsedMs": 5008.150084000008,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 75,
+      "elapsedMs": 5010.690042000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 76,
+      "elapsedMs": 5011.737916999991,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 77,
+      "elapsedMs": 5016.226792000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 78,
+      "elapsedMs": 5011.378417,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 79,
+      "elapsedMs": 5013.127625000008,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 80,
+      "elapsedMs": 5009.500499999995,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 81,
+      "elapsedMs": 5011.114874999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 83,
+      "elapsedMs": 5012.609958000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 82,
+      "elapsedMs": 5019.338082999995,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 84,
+      "elapsedMs": 5010.803374999989,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 85,
+      "elapsedMs": 5013.456124999997,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 86,
+      "elapsedMs": 5011.302292000008,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 87,
+      "elapsedMs": 5010.52066699999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 89,
+      "elapsedMs": 5010.052209000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 88,
+      "elapsedMs": 5014.085707999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 90,
+      "elapsedMs": 5014.600125000012,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 91,
+      "elapsedMs": 5011.646292000005,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 92,
+      "elapsedMs": 5010.067374999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 94,
+      "elapsedMs": 5012.425041999988,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 93,
+      "elapsedMs": 5013.257041999997,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 95,
+      "elapsedMs": 5007.815083000009,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 96,
+      "elapsedMs": 5009.788042,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 97,
+      "elapsedMs": 5007.924707999991,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 98,
+      "elapsedMs": 5007.6963749999995,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 100,
+      "elapsedMs": 5012.090500000006,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": true,
+      "concurrency": 5,
+      "sequence": 99,
+      "elapsedMs": 5014.367666999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 1,
+      "elapsedMs": 1505.9195409999998,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 2,
+      "elapsedMs": 1539.507125,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 3,
+      "elapsedMs": 1500.5485420000005,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 4,
+      "elapsedMs": 1521.5069999999996,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 5,
+      "elapsedMs": 1618.8608750000003,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 6,
+      "elapsedMs": 1479.0145830000001,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 7,
+      "elapsedMs": 1500.0139170000002,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 8,
+      "elapsedMs": 1575.5337920000002,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 9,
+      "elapsedMs": 1547.5773750000008,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 10,
+      "elapsedMs": 1754.7539579999975,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 11,
+      "elapsedMs": 1671.2678749999977,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 12,
+      "elapsedMs": 1493.7790000000023,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 13,
+      "elapsedMs": 1592.6759579999998,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 14,
+      "elapsedMs": 1646.5377079999998,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 15,
+      "elapsedMs": 1643.668375000001,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 16,
+      "elapsedMs": 2078.5760840000003,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 17,
+      "elapsedMs": 1574.896249999998,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 18,
+      "elapsedMs": 1577.3220419999998,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 19,
+      "elapsedMs": 1550.7197080000005,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 20,
+      "elapsedMs": 1469.7679579999967,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 21,
+      "elapsedMs": 1585.1602920000005,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 22,
+      "elapsedMs": 1496.5293749999983,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 23,
+      "elapsedMs": 1484.6578749999971,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 24,
+      "elapsedMs": 1492.0737500000032,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 25,
+      "elapsedMs": 1652.5248340000035,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 26,
+      "elapsedMs": 1743.9012499999953,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 27,
+      "elapsedMs": 1511.8586670000004,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 28,
+      "elapsedMs": 1512.7087079999983,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 29,
+      "elapsedMs": 1642.1610839999994,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 30,
+      "elapsedMs": 1502.9746250000026,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 31,
+      "elapsedMs": 1520.4271670000016,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 32,
+      "elapsedMs": 1562.3332080000037,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 33,
+      "elapsedMs": 1601.1484580000033,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 34,
+      "elapsedMs": 1690.1419160000005,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 35,
+      "elapsedMs": 1749.5002499999973,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 36,
+      "elapsedMs": 1641.1187499999942,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 37,
+      "elapsedMs": 1438.940290999999,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 38,
+      "elapsedMs": 1498.4860409999965,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 39,
+      "elapsedMs": 1512.2448330000043,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 40,
+      "elapsedMs": 1529.1056670000035,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 41,
+      "elapsedMs": 1514.6164589999971,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 42,
+      "elapsedMs": 1582.7745419999992,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 43,
+      "elapsedMs": 1500.7467499999912,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 44,
+      "elapsedMs": 1450.5096670000057,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 45,
+      "elapsedMs": 1427.096166999996,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 46,
+      "elapsedMs": 1490.6142090000067,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 47,
+      "elapsedMs": 1460.3087090000045,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 48,
+      "elapsedMs": 1459.9015000000072,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 49,
+      "elapsedMs": 1518.6807079999999,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 50,
+      "elapsedMs": 1455.8639159999875,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 51,
+      "elapsedMs": 1475.4520829999965,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 52,
+      "elapsedMs": 1502.7319579999894,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 53,
+      "elapsedMs": 1459.2469580000034,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 54,
+      "elapsedMs": 1503.0684159999946,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 55,
+      "elapsedMs": 1583.1097909999953,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 56,
+      "elapsedMs": 1487.908209000001,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 57,
+      "elapsedMs": 1548.2953750000015,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 58,
+      "elapsedMs": 1601.4116670000076,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 59,
+      "elapsedMs": 1684.4377500000119,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 60,
+      "elapsedMs": 1440.0757920000033,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 61,
+      "elapsedMs": 1561.5657500000088,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 62,
+      "elapsedMs": 1777.372416000013,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 63,
+      "elapsedMs": 1630.358666,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 64,
+      "elapsedMs": 1395.892292000004,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 65,
+      "elapsedMs": 1738.054833000002,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 66,
+      "elapsedMs": 1445.2391249999928,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 67,
+      "elapsedMs": 1480.558917000002,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 68,
+      "elapsedMs": 1566.1500420000084,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 69,
+      "elapsedMs": 1524.1674580000108,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 70,
+      "elapsedMs": 1583.0284159999865,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 71,
+      "elapsedMs": 1545.3109590000095,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 72,
+      "elapsedMs": 1585.5970830000006,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 73,
+      "elapsedMs": 1826.1846249999944,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 74,
+      "elapsedMs": 1925.578708000001,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 75,
+      "elapsedMs": 1929.1992920000048,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 76,
+      "elapsedMs": 1623.0007920000062,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 77,
+      "elapsedMs": 1709.5007079999923,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 78,
+      "elapsedMs": 1667.23545800001,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 79,
+      "elapsedMs": 1652.664957999994,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 80,
+      "elapsedMs": 1706.8983750000043,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 81,
+      "elapsedMs": 1643.7619169999962,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 82,
+      "elapsedMs": 1614.3681670000078,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 83,
+      "elapsedMs": 1749.1754580000124,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 84,
+      "elapsedMs": 1658.994624999992,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 85,
+      "elapsedMs": 1629.5021669999987,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 86,
+      "elapsedMs": 1619.406667000003,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 87,
+      "elapsedMs": 1551.056042000011,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 88,
+      "elapsedMs": 1530.6089999999967,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 89,
+      "elapsedMs": 1649.7793750000128,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 90,
+      "elapsedMs": 1525.9821250000095,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 91,
+      "elapsedMs": 1610.0816249999916,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 92,
+      "elapsedMs": 1554.1270000000077,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 93,
+      "elapsedMs": 1490.9147499999963,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 94,
+      "elapsedMs": 1538.23758299998,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 95,
+      "elapsedMs": 1501.11158300002,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 96,
+      "elapsedMs": 1672.9294999999984,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 97,
+      "elapsedMs": 1721.9723330000124,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 98,
+      "elapsedMs": 1670.143000000011,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 99,
+      "elapsedMs": 1528.9587499999907,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 1,
+      "sequence": 100,
+      "elapsedMs": 1462.2474169999768,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 1,
+      "elapsedMs": 1529.8288330000069,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 3,
+      "elapsedMs": 3078.5190000000002,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 5,
+      "elapsedMs": 4505.018792000017,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 4,
+      "elapsedMs": 5034.429040999996,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 2,
+      "elapsedMs": 5035.904540999996,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 6,
+      "elapsedMs": 5008.954249999981,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 7,
+      "elapsedMs": 4955.636957999988,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 8,
+      "elapsedMs": 4949.071916000015,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 9,
+      "elapsedMs": 5009.347333999991,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 10,
+      "elapsedMs": 5012.084415999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 11,
+      "elapsedMs": 5010.087790999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 12,
+      "elapsedMs": 5009.158999999985,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 13,
+      "elapsedMs": 5008.583707999991,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 14,
+      "elapsedMs": 5011.265333000018,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 15,
+      "elapsedMs": 5016.171249999985,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 16,
+      "elapsedMs": 5011.045374999987,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 17,
+      "elapsedMs": 5010.657042000006,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 18,
+      "elapsedMs": 5010.849542000011,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 19,
+      "elapsedMs": 5010.737334000005,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 20,
+      "elapsedMs": 5010.694208000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 21,
+      "elapsedMs": 5012.856832999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 22,
+      "elapsedMs": 5010.602333999996,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 23,
+      "elapsedMs": 5010.104416999995,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 24,
+      "elapsedMs": 5009.739249999984,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 25,
+      "elapsedMs": 5010.215708999982,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 26,
+      "elapsedMs": 5010.577083000011,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 27,
+      "elapsedMs": 5011.503291999979,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 28,
+      "elapsedMs": 5009.517374999996,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 29,
+      "elapsedMs": 5009.850667000021,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 30,
+      "elapsedMs": 5010.427666000003,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 31,
+      "elapsedMs": 5008.039458000014,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 32,
+      "elapsedMs": 5008.937291999988,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 33,
+      "elapsedMs": 5008.846625000006,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 34,
+      "elapsedMs": 5010.243084000016,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 35,
+      "elapsedMs": 5009.374166999973,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 36,
+      "elapsedMs": 5012.984292000008,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 37,
+      "elapsedMs": 5009.708749999991,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 38,
+      "elapsedMs": 5008.533166999987,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 39,
+      "elapsedMs": 5010.960583000007,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 40,
+      "elapsedMs": 5010.034500000009,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 41,
+      "elapsedMs": 5009.991375000012,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 42,
+      "elapsedMs": 5010.7301670000015,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 43,
+      "elapsedMs": 5010.930374999996,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 44,
+      "elapsedMs": 5009.146416000003,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 45,
+      "elapsedMs": 5009.774166000017,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 46,
+      "elapsedMs": 5009.461250000022,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 47,
+      "elapsedMs": 5009.57583300001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 48,
+      "elapsedMs": 5008.366875000007,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 49,
+      "elapsedMs": 5009.919374999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 50,
+      "elapsedMs": 5010.219624999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 51,
+      "elapsedMs": 5010.5380000000005,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 52,
+      "elapsedMs": 5012.668208000017,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 53,
+      "elapsedMs": 5012.036167000013,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 54,
+      "elapsedMs": 5011.716249999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 55,
+      "elapsedMs": 5011.812957999995,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 56,
+      "elapsedMs": 5009.901500000007,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 57,
+      "elapsedMs": 4969.723125000019,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 58,
+      "elapsedMs": 4968.489624999987,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 59,
+      "elapsedMs": 5011.757791000011,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 60,
+      "elapsedMs": 5009.918291000009,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 61,
+      "elapsedMs": 5010.520667000004,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 62,
+      "elapsedMs": 5011.451375000004,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 63,
+      "elapsedMs": 5014.275166999985,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 64,
+      "elapsedMs": 5016.765833000012,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 65,
+      "elapsedMs": 5010.142208000005,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 66,
+      "elapsedMs": 5000.4311670000025,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 67,
+      "elapsedMs": 5007.449625000008,
+      "mode": "ai",
+      "reason": null
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 68,
+      "elapsedMs": 5010.864916999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 69,
+      "elapsedMs": 5009.714917000005,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 70,
+      "elapsedMs": 5012.809999999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 71,
+      "elapsedMs": 5009.560833000025,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 72,
+      "elapsedMs": 5010.362374999997,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 73,
+      "elapsedMs": 5010.407875000004,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 74,
+      "elapsedMs": 5009.7312499999825,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 75,
+      "elapsedMs": 5012.328415999975,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 76,
+      "elapsedMs": 5008.449124999985,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 77,
+      "elapsedMs": 5015.655333000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 78,
+      "elapsedMs": 5010.401958000002,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 79,
+      "elapsedMs": 5006.701874999999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 80,
+      "elapsedMs": 5012.18645899999,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 81,
+      "elapsedMs": 5025.741249999992,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 82,
+      "elapsedMs": 5009.107916999987,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 83,
+      "elapsedMs": 5011.519333000004,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 84,
+      "elapsedMs": 5010.784165999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 85,
+      "elapsedMs": 5008.592334000015,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 86,
+      "elapsedMs": 5013.508084000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 87,
+      "elapsedMs": 5008.885125000001,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 88,
+      "elapsedMs": 5007.8399999999965,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 89,
+      "elapsedMs": 5007.218332999997,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 90,
+      "elapsedMs": 5007.842124999996,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 91,
+      "elapsedMs": 5010.747416999977,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 92,
+      "elapsedMs": 5010.3048749999725,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 93,
+      "elapsedMs": 5009.692415999976,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 94,
+      "elapsedMs": 5010.186958000006,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 95,
+      "elapsedMs": 5011.526665999991,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 96,
+      "elapsedMs": 5008.282249999989,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 97,
+      "elapsedMs": 5014.544999999984,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 98,
+      "elapsedMs": 5008.962041000021,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 99,
+      "elapsedMs": 5010.313332999998,
+      "mode": "deterministic",
+      "reason": "timeout"
+    },
+    {
+      "outage": false,
+      "concurrency": 5,
+      "sequence": 100,
+      "elapsedMs": 5010.15625,
+      "mode": "deterministic",
+      "reason": "timeout"
+    }
+  ]
+}

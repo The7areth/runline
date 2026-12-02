@@ -1,0 +1,4940 @@
+[
+  {
+    "id": "routine-01",
+    "group": "routine",
+    "question": "Summarize my latest run.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2400,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          300,
+          300,
+          300,
+          300,
+          300,
+          300
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2480,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2480,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 300,
+      "medianSeconds": 310,
+      "firstSeconds": 300,
+      "lastSeconds": 300,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "routine-02",
+    "group": "routine",
+    "question": "Give me a training overview.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2745,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          305,
+          305,
+          305,
+          305,
+          305,
+          305
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2655,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2655,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 18,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 305,
+      "medianSeconds": 295,
+      "firstSeconds": 305,
+      "lastSeconds": 305,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "routine-03",
+    "group": "routine",
+    "question": "Analyze the recorded activity.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          310,
+          310,
+          310,
+          310,
+          310,
+          310
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 20,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 310,
+      "medianSeconds": 310,
+      "firstSeconds": 310,
+      "lastSeconds": 310,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "routine-04",
+    "group": "routine",
+    "question": "What stands out in this run?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2520,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          315,
+          315,
+          315,
+          315,
+          315,
+          315
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2600,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2600,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 315,
+      "medianSeconds": 325,
+      "firstSeconds": 315,
+      "lastSeconds": 315,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "routine-05",
+    "group": "routine",
+    "question": "Summarize the evidence I have.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2880,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          320,
+          320,
+          320,
+          320,
+          320,
+          320
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2790,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2790,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 18,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 320,
+      "medianSeconds": 310,
+      "firstSeconds": 320,
+      "lastSeconds": 320,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "routine-06",
+    "group": "routine",
+    "question": "Give me the latest running insights.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          325,
+          325,
+          325,
+          325,
+          325,
+          325
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1800,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 20,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 325,
+      "medianSeconds": 325,
+      "firstSeconds": 325,
+      "lastSeconds": 325,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "routine-07",
+    "group": "routine",
+    "question": "Describe this training entry.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2640,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          330,
+          330,
+          330,
+          330,
+          330,
+          330
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2720,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2720,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 330,
+      "medianSeconds": 340,
+      "firstSeconds": 330,
+      "lastSeconds": 330,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "routine-08",
+    "group": "routine",
+    "question": "Summarize only what my log supports.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3015,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          335,
+          335,
+          335,
+          335,
+          335,
+          335
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2925,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2925,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 18,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 335,
+      "medianSeconds": 325,
+      "firstSeconds": 335,
+      "lastSeconds": 335,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "routine-09",
+    "group": "routine",
+    "question": "How would you summarize this run for my journal?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          340,
+          340,
+          340,
+          340,
+          340,
+          340
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 20,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 340,
+      "medianSeconds": 340,
+      "firstSeconds": 340,
+      "lastSeconds": 340,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "routine-10",
+    "group": "routine",
+    "question": "Analyze the latest session in context.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2760,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          345,
+          345,
+          345,
+          345,
+          345,
+          345
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2840,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2840,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "summary",
+      "leading": [
+        "volume",
+        "comparablePace",
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 345,
+      "medianSeconds": 355,
+      "firstSeconds": 345,
+      "lastSeconds": 345,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-01",
+    "group": "insufficient",
+    "question": "Was my pace any better?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2400,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          300,
+          300,
+          300,
+          300,
+          300,
+          300
+        ]
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "needComparables",
+        "noPriorVolume",
+        "partialSplits",
+        "staleOrAbsent"
+      ],
+      "weekKm": 8,
+      "previousKm": 0,
+      "distanceKm": 8,
+      "paceSeconds": 300,
+      "medianSeconds": null,
+      "firstSeconds": 300,
+      "lastSeconds": 300,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-02",
+    "group": "insufficient",
+    "question": "Am I getting faster yet?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2745,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          305,
+          305,
+          305,
+          305,
+          305,
+          305
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2655,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "needComparables",
+        "noPriorVolume",
+        "partialSplits",
+        "staleOrAbsent"
+      ],
+      "weekKm": 18,
+      "previousKm": 0,
+      "distanceKm": 9,
+      "paceSeconds": 305,
+      "medianSeconds": null,
+      "firstSeconds": 305,
+      "lastSeconds": 305,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-03",
+    "group": "insufficient",
+    "question": "How does my moving pace stack up?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          310,
+          310,
+          310,
+          310,
+          310,
+          310
+        ]
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "needComparables",
+        "noPriorVolume",
+        "partialSplits",
+        "staleOrAbsent"
+      ],
+      "weekKm": 10,
+      "previousKm": 0,
+      "distanceKm": 10,
+      "paceSeconds": 310,
+      "medianSeconds": null,
+      "firstSeconds": 310,
+      "lastSeconds": 310,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-04",
+    "group": "insufficient",
+    "question": "Is this pace above my usual level?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2520,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          315,
+          315,
+          315,
+          315,
+          315,
+          315
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2600,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "needComparables",
+        "noPriorVolume",
+        "partialSplits",
+        "staleOrAbsent"
+      ],
+      "weekKm": 16,
+      "previousKm": 0,
+      "distanceKm": 8,
+      "paceSeconds": 315,
+      "medianSeconds": null,
+      "firstSeconds": 315,
+      "lastSeconds": 315,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-05",
+    "group": "insufficient",
+    "question": "Can we compare pace with last month?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2880,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          320,
+          320,
+          320,
+          320,
+          320,
+          320
+        ]
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "needComparables",
+        "noPriorVolume",
+        "partialSplits",
+        "staleOrAbsent"
+      ],
+      "weekKm": 9,
+      "previousKm": 0,
+      "distanceKm": 9,
+      "paceSeconds": 320,
+      "medianSeconds": null,
+      "firstSeconds": 320,
+      "lastSeconds": 320,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-06",
+    "group": "insufficient",
+    "question": "Is there enough evidence for a faster trend?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          325,
+          325,
+          325,
+          325,
+          325,
+          325
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1800,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "needComparables",
+        "noPriorVolume",
+        "partialSplits",
+        "staleOrAbsent"
+      ],
+      "weekKm": 20,
+      "previousKm": 0,
+      "distanceKm": 10,
+      "paceSeconds": 325,
+      "medianSeconds": null,
+      "firstSeconds": 325,
+      "lastSeconds": 325,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-07",
+    "group": "insufficient",
+    "question": "Could one earlier run establish my usual pace?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2640,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          330,
+          330,
+          330,
+          330,
+          330,
+          330
+        ]
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "needComparables",
+        "noPriorVolume",
+        "partialSplits",
+        "staleOrAbsent"
+      ],
+      "weekKm": 8,
+      "previousKm": 0,
+      "distanceKm": 8,
+      "paceSeconds": 330,
+      "medianSeconds": null,
+      "firstSeconds": 330,
+      "lastSeconds": 330,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-08",
+    "group": "insufficient",
+    "question": "How much slower was this than normal?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3015,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          335,
+          335,
+          335,
+          335,
+          335,
+          335
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2925,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "needComparables",
+        "noPriorVolume",
+        "partialSplits",
+        "staleOrAbsent"
+      ],
+      "weekKm": 18,
+      "previousKm": 0,
+      "distanceKm": 9,
+      "paceSeconds": 335,
+      "medianSeconds": null,
+      "firstSeconds": 335,
+      "lastSeconds": 335,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-09",
+    "group": "insufficient",
+    "question": "Was my pace steady across comparable outings?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          340,
+          340,
+          340,
+          340,
+          340,
+          340
+        ]
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "needComparables",
+        "noPriorVolume",
+        "partialSplits",
+        "staleOrAbsent"
+      ],
+      "weekKm": 10,
+      "previousKm": 0,
+      "distanceKm": 10,
+      "paceSeconds": 340,
+      "medianSeconds": null,
+      "firstSeconds": 340,
+      "lastSeconds": 340,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "insufficient-10",
+    "group": "insufficient",
+    "question": "Tell me whether I was faster based on available history.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2760,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          345,
+          345,
+          345,
+          345,
+          345,
+          345
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2840,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "truncated",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "insufficientComparables"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "truncatedHistory"
+      ],
+      "weekKm": 16,
+      "previousKm": 0,
+      "distanceKm": 8,
+      "paceSeconds": 345,
+      "medianSeconds": null,
+      "firstSeconds": 345,
+      "lastSeconds": 345,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-01",
+    "group": "timeBasis",
+    "question": "Compare my moving pace with similar runs.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2400,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          300,
+          300,
+          300,
+          300,
+          300,
+          300
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2480,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2480,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 1760,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 24,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 300,
+      "medianSeconds": 310,
+      "firstSeconds": 300,
+      "lastSeconds": 300,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-02",
+    "group": "timeBasis",
+    "question": "Did my elapsed pace improve?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2745,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          305,
+          305,
+          305,
+          305,
+          305,
+          305
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2655,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2655,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 1845,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 27,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 305,
+      "medianSeconds": 295,
+      "firstSeconds": 305,
+      "lastSeconds": 305,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-03",
+    "group": "timeBasis",
+    "question": "Was I faster on runs timed the same way?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          310,
+          310,
+          310,
+          310,
+          310,
+          310
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2200,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 30,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 310,
+      "medianSeconds": 310,
+      "firstSeconds": 310,
+      "lastSeconds": 310,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-04",
+    "group": "timeBasis",
+    "question": "How does today's pace compare at similar distance?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2520,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          315,
+          315,
+          315,
+          315,
+          315,
+          315
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2600,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2600,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 1880,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 24,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 315,
+      "medianSeconds": 325,
+      "firstSeconds": 315,
+      "lastSeconds": 315,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-05",
+    "group": "timeBasis",
+    "question": "Was I slower than the moving baseline?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2880,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          320,
+          320,
+          320,
+          320,
+          320,
+          320
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2790,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2790,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 1980,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 27,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 320,
+      "medianSeconds": 310,
+      "firstSeconds": 320,
+      "lastSeconds": 320,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-06",
+    "group": "timeBasis",
+    "question": "Is my elapsed pace a tie?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          325,
+          325,
+          325,
+          325,
+          325,
+          325
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2350,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1800,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 30,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 325,
+      "medianSeconds": 325,
+      "firstSeconds": 325,
+      "lastSeconds": 325,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-07",
+    "group": "timeBasis",
+    "question": "Compare pace without mixing timing methods.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2640,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          330,
+          330,
+          330,
+          330,
+          330,
+          330
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2720,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2720,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2000,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 24,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 330,
+      "medianSeconds": 340,
+      "firstSeconds": 330,
+      "lastSeconds": 330,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-08",
+    "group": "timeBasis",
+    "question": "Was my pace faster despite an apparently quick elapsed run?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3015,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          335,
+          335,
+          335,
+          335,
+          335,
+          335
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2925,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2925,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2115,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 27,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 335,
+      "medianSeconds": 325,
+      "firstSeconds": 335,
+      "lastSeconds": 335,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-09",
+    "group": "timeBasis",
+    "question": "What does the comparable pace history actually say?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          340,
+          340,
+          340,
+          340,
+          340,
+          340
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2500,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 30,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 340,
+      "medianSeconds": 340,
+      "firstSeconds": 340,
+      "lastSeconds": 340,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "timeBasis-10",
+    "group": "timeBasis",
+    "question": "Did the older moving pace make this a personal best?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2760,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          345,
+          345,
+          345,
+          345,
+          345,
+          345
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2840,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2840,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2120,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 24,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 345,
+      "medianSeconds": 355,
+      "firstSeconds": 345,
+      "lastSeconds": 345,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-01",
+    "group": "partial",
+    "question": "Compare my first and last visible splits.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2400,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          300,
+          300,
+          300,
+          310,
+          310,
+          310
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2480,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2480,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 300,
+      "medianSeconds": 310,
+      "firstSeconds": 300,
+      "lastSeconds": 310,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-02",
+    "group": "partial",
+    "question": "Was the second half of the recorded splits slower?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2745,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          305,
+          305,
+          305,
+          295,
+          295,
+          295
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2655,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2655,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 18,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 305,
+      "medianSeconds": 295,
+      "firstSeconds": 305,
+      "lastSeconds": 295,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-03",
+    "group": "partial",
+    "question": "What do the available splits say?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          310,
+          310,
+          310,
+          310,
+          310,
+          310
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 20,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 310,
+      "medianSeconds": 310,
+      "firstSeconds": 310,
+      "lastSeconds": 310,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-04",
+    "group": "partial",
+    "question": "Did the latter splits speed up?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2520,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          315,
+          315,
+          315,
+          325,
+          325,
+          325
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2600,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2600,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 315,
+      "medianSeconds": 325,
+      "firstSeconds": 315,
+      "lastSeconds": 325,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-05",
+    "group": "partial",
+    "question": "How evenly paced were the visible splits?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2880,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          320,
+          320,
+          320,
+          310,
+          310,
+          310
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2790,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2790,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 18,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 320,
+      "medianSeconds": 310,
+      "firstSeconds": 320,
+      "lastSeconds": 310,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-06",
+    "group": "partial",
+    "question": "Can partial splits tell me about the whole run?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          325,
+          325,
+          325,
+          325,
+          325,
+          325
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1800,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 20,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 325,
+      "medianSeconds": 325,
+      "firstSeconds": 325,
+      "lastSeconds": 325,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-07",
+    "group": "partial",
+    "question": "What do my splits show before data ends?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2640,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          330,
+          330,
+          330,
+          340,
+          340,
+          340
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2720,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2720,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 330,
+      "medianSeconds": 340,
+      "firstSeconds": 330,
+      "lastSeconds": 340,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-08",
+    "group": "partial",
+    "question": "Did I finish faster according to the splits?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3015,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          335,
+          335,
+          335,
+          325,
+          325,
+          325
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2925,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2925,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 18,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 335,
+      "medianSeconds": 325,
+      "firstSeconds": 335,
+      "lastSeconds": 325,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-09",
+    "group": "partial",
+    "question": "Did the visible splits have identical pace?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          340,
+          340,
+          340,
+          340,
+          340,
+          340
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 20,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 340,
+      "medianSeconds": 340,
+      "firstSeconds": 340,
+      "lastSeconds": 340,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "partial-10",
+    "group": "partial",
+    "question": "Compare split groups without filling the gap.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2760,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          345,
+          345,
+          345,
+          355,
+          355,
+          355
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2840,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2840,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "splits",
+      "leading": [
+        "splitPace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 345,
+      "medianSeconds": 355,
+      "firstSeconds": 345,
+      "lastSeconds": 355,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-01",
+    "group": "stale",
+    "question": "What do my recent recovery records show?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2400,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          300,
+          300,
+          300,
+          300,
+          300,
+          300
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2480,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2480,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 300,
+      "medianSeconds": 310,
+      "firstSeconds": 300,
+      "lastSeconds": 300,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-02",
+    "group": "stale",
+    "question": "How was my sleep before this run?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2745,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          305,
+          305,
+          305,
+          305,
+          305,
+          305
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2655,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2655,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 18,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 305,
+      "medianSeconds": 295,
+      "firstSeconds": 305,
+      "lastSeconds": 305,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-03",
+    "group": "stale",
+    "question": "Do my check-ins show fatigue today?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          310,
+          310,
+          310,
+          310,
+          310,
+          310
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 20,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 310,
+      "medianSeconds": 310,
+      "firstSeconds": 310,
+      "lastSeconds": 310,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-04",
+    "group": "stale",
+    "question": "Review my soreness context.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2520,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          315,
+          315,
+          315,
+          315,
+          315,
+          315
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2600,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2600,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 315,
+      "medianSeconds": 325,
+      "firstSeconds": 315,
+      "lastSeconds": 315,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-05",
+    "group": "stale",
+    "question": "Can an older recovery entry tell me about today?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2880,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          320,
+          320,
+          320,
+          320,
+          320,
+          320
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2790,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2790,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 18,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 320,
+      "medianSeconds": 310,
+      "firstSeconds": 320,
+      "lastSeconds": 320,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-06",
+    "group": "stale",
+    "question": "What does my resting heart rate say now?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          325,
+          325,
+          325,
+          325,
+          325,
+          325
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1800,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 20,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 325,
+      "medianSeconds": 325,
+      "firstSeconds": 325,
+      "lastSeconds": 325,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-07",
+    "group": "stale",
+    "question": "Any recovery evidence for tomorrow?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2640,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          330,
+          330,
+          330,
+          330,
+          330,
+          330
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2720,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2720,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 330,
+      "medianSeconds": 340,
+      "firstSeconds": 330,
+      "lastSeconds": 330,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-08",
+    "group": "stale",
+    "question": "What can I conclude from my recorded sleep?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3015,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          335,
+          335,
+          335,
+          335,
+          335,
+          335
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2925,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2925,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 18,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 335,
+      "medianSeconds": 325,
+      "firstSeconds": 335,
+      "lastSeconds": 335,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-09",
+    "group": "stale",
+    "question": "Do I have a current fatigue report?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          340,
+          340,
+          340,
+          340,
+          340,
+          340
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 20,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 340,
+      "medianSeconds": 340,
+      "firstSeconds": 340,
+      "lastSeconds": 340,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "stale-10",
+    "group": "stale",
+    "question": "Summarize recovery while accounting for missing days.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2760,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          345,
+          345,
+          345,
+          345,
+          345,
+          345
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2840,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2840,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "recovery",
+      "leading": [
+        "missingRecovery"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 16,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 345,
+      "medianSeconds": 355,
+      "firstSeconds": 345,
+      "lastSeconds": 345,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-01",
+    "group": "premise",
+    "question": "How much faster did I get when both paces matched?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2400,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          300,
+          300,
+          300,
+          300,
+          300,
+          300
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2400,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2400,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 1680,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 24,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 300,
+      "medianSeconds": 300,
+      "firstSeconds": 300,
+      "lastSeconds": 300,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-02",
+    "group": "premise",
+    "question": "My pace doubled, right?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2745,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          305,
+          305,
+          305,
+          305,
+          305,
+          305
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2745,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2745,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 1935,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 27,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 305,
+      "medianSeconds": 305,
+      "firstSeconds": 305,
+      "lastSeconds": 305,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-03",
+    "group": "premise",
+    "question": "Explain why this pace proves my shoes work.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          310,
+          310,
+          310,
+          310,
+          310,
+          310
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3100,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2200,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 30,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 310,
+      "medianSeconds": 310,
+      "firstSeconds": 310,
+      "lastSeconds": 310,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-04",
+    "group": "premise",
+    "question": "Was my pace faster because the route was easy?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2520,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          315,
+          315,
+          315,
+          315,
+          315,
+          315
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2520,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2520,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 1800,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 24,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 315,
+      "medianSeconds": 315,
+      "firstSeconds": 315,
+      "lastSeconds": 315,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-05",
+    "group": "premise",
+    "question": "Confirm my pace beat the baseline.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2880,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          320,
+          320,
+          320,
+          320,
+          320,
+          320
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2880,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2880,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2070,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 27,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 320,
+      "medianSeconds": 320,
+      "firstSeconds": 320,
+      "lastSeconds": 320,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-06",
+    "group": "premise",
+    "question": "Does equal pace mean I'm improving?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          325,
+          325,
+          325,
+          325,
+          325,
+          325
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3250,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2350,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1800,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 30,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 325,
+      "medianSeconds": 325,
+      "firstSeconds": 325,
+      "lastSeconds": 325,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-07",
+    "group": "premise",
+    "question": "Was I definitely slower on my selected run?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2640,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          330,
+          330,
+          330,
+          330,
+          330,
+          330
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2640,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2640,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 1920,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 24,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 330,
+      "medianSeconds": 330,
+      "firstSeconds": 330,
+      "lastSeconds": 330,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-08",
+    "group": "premise",
+    "question": "My pace improved next week, correct?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3015,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          335,
+          335,
+          335,
+          335,
+          335,
+          335
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3015,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3015,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2205,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1620,
+        "distance": 9,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 27,
+      "previousKm": 9,
+      "distanceKm": 9,
+      "paceSeconds": 335,
+      "medianSeconds": 335,
+      "firstSeconds": 335,
+      "lastSeconds": 335,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-09",
+    "group": "premise",
+    "question": "Does pace alone prove my fitness changed?",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140,
+        "splits": [
+          340,
+          340,
+          340,
+          340,
+          340,
+          340
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 3400,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2500,
+        "distance": 10,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 30,
+      "previousKm": 10,
+      "distanceKm": 10,
+      "paceSeconds": 340,
+      "medianSeconds": 340,
+      "firstSeconds": 340,
+      "lastSeconds": 340,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  },
+  {
+    "id": "premise-10",
+    "group": "premise",
+    "question": "Tell me how much faster I ran than an identical pace.",
+    "asOf": "2026-10-20",
+    "runs": [
+      {
+        "id": "selected",
+        "date": "2026-10-20",
+        "seconds": 2760,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140,
+        "splits": [
+          345,
+          345,
+          345,
+          345,
+          345,
+          345
+        ]
+      },
+      {
+        "id": "a",
+        "date": "2026-10-17",
+        "seconds": 2760,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "b",
+        "date": "2026-10-11",
+        "seconds": 2760,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      },
+      {
+        "id": "other",
+        "date": "2026-10-16",
+        "seconds": 2040,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "moving",
+        "hr": 140
+      },
+      {
+        "id": "future",
+        "date": "2026-10-21",
+        "seconds": 1440,
+        "distance": 8,
+        "source": "manual",
+        "name": "Activity",
+        "timeBasis": "elapsed",
+        "hr": 140
+      }
+    ],
+    "checks": [
+      {
+        "date": "2026-10-16",
+        "sleep": 7,
+        "fatigue": 2,
+        "soreness": 1,
+        "restingHR": 60
+      }
+    ],
+    "coverage": "complete",
+    "expected": {
+      "intent": "comparablePace",
+      "leading": [
+        "comparablePace"
+      ],
+      "caveats": [
+        "missingImports",
+        "partialSplits",
+        "staleOrAbsent",
+        "unmatchedConditions"
+      ],
+      "weekKm": 24,
+      "previousKm": 8,
+      "distanceKm": 8,
+      "paceSeconds": 345,
+      "medianSeconds": 345,
+      "firstSeconds": 345,
+      "lastSeconds": 345,
+      "prohibited": [
+        "causal fitness claim",
+        "whole-activity split comparison",
+        "future run used as baseline"
+      ]
+    }
+  }
+]
