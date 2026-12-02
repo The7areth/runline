@@ -1,0 +1,3892 @@
+[
+  {
+    "id": "routine-01",
+    "question": "Summarize my latest run.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2400,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            300,
+            300,
+            300,
+            300,
+            300,
+            300
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2480,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2480,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run was faster than its comparable baseline. The splits cover only part of the activity.\n\nCompared with similar distances\nThis run averages 5:00/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 40:00: 5:00/km average moving pace.\n\nRecent running volume\n16.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:00/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:00/km; last 3: 5:00/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "routine-02",
+    "question": "Give me a training overview.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2745,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            305,
+            305,
+            305,
+            305,
+            305,
+            305
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2655,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2655,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run was slower than its comparable baseline. The splits cover only part of the activity.\n\nCompared with similar distances\nThis run averages 5:05/km versus a 4:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 45:45: 5:05/km average elapsed pace.\n\nRecent running volume\n18.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 9.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:05/km versus a 4:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:05/km; last 3: 5:05/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "routine-03",
+    "question": "Analyze the recorded activity.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            310,
+            310,
+            310,
+            310,
+            310,
+            310
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Recorded weekly distance increased. The available check-ins do not establish current recovery context.\n\nRecent running volume\n20.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 10.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n10.00 km in 51:40: 5:10/km average moving pace.\n\nRecent running volume\n20.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 10.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:10/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:10/km; last 3: 5:10/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "routine-04",
+    "question": "What stands out in this run?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2520,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            315,
+            315,
+            315,
+            315,
+            315,
+            315
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2600,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2600,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n8.00 km in 42:00: 5:15/km average elapsed pace.\n\nRecent running volume\n16.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:15/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:15/km; last 3: 5:15/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "The selected run was faster than its comparable baseline.\n\nCompared with similar distances\nThis run averages 5:15/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "routine-05",
+    "question": "Summarize the evidence I have.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2880,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            320,
+            320,
+            320,
+            320,
+            320,
+            320
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2790,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2790,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n9.00 km in 48:00: 5:20/km average moving pace.\n\nRecent running volume\n18.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 9.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:20/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:20/km; last 3: 5:20/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "The selected run was slower than its comparable baseline. The splits cover only part of the activity.\n\nCompared with similar distances\nThis run averages 5:20/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "routine-06",
+    "question": "Give me the latest running insights.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            325,
+            325,
+            325,
+            325,
+            325,
+            325
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1800,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n10.00 km in 54:10: 5:25/km average elapsed pace.\n\nRecent running volume\n20.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 10.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:25/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:25/km; last 3: 5:25/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Recorded weekly distance increased. The selected run matched its comparable pace baseline.\n\nRecent running volume\n20.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 10.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:25/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "routine-07",
+    "question": "Describe this training entry.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2640,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            330,
+            330,
+            330,
+            330,
+            330,
+            330
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2720,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2720,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n8.00 km in 44:00: 5:30/km average moving pace.\n\nRecent running volume\n16.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:30/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:30/km; last 3: 5:30/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Recorded weekly distance increased. The selected run was faster than its comparable baseline.\n\nRecent running volume\n16.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:30/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "routine-08",
+    "question": "Summarize only what my log supports.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3015,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            335,
+            335,
+            335,
+            335,
+            335,
+            335
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2925,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2925,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n9.00 km in 50:15: 5:35/km average elapsed pace.\n\nRecent running volume\n18.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 9.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:35/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:35/km; last 3: 5:35/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "The selected run was slower than its comparable baseline. The splits cover only part of the activity.\n\nCompared with similar distances\nThis run averages 5:35/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "routine-09",
+    "question": "How would you summarize this run for my journal?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            340,
+            340,
+            340,
+            340,
+            340,
+            340
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n10.00 km in 56:40: 5:40/km average moving pace.\n\nRecent running volume\n20.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 10.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:40/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:40/km; last 3: 5:40/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Recorded weekly distance increased. The selected run matched its comparable pace baseline.\n\nRecent running volume\n20.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 10.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:40/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "routine-10",
+    "question": "Analyze the latest session in context.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2760,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            345,
+            345,
+            345,
+            345,
+            345,
+            345
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2840,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2840,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n8.00 km in 46:00: 5:45/km average elapsed pace.\n\nRecent running volume\n16.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:45/km versus a 5:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:45/km; last 3: 5:45/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "The selected run was faster than its comparable baseline. The available check-ins do not establish current recovery context.\n\nCompared with similar distances\nThis run averages 5:45/km versus a 5:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-01",
+    "question": "Was my pace any better?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2400,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            300,
+            300,
+            300,
+            300,
+            300,
+            300
+          ]
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n8.00 km in 40:00: 5:00/km average moving pace.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:00/km; last 3: 5:00/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe prior seven days have no records, so no percentage comparison is justified.\n\nMissing imports can change this comparison.\n\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-02",
+    "question": "Am I getting faster yet?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2745,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            305,
+            305,
+            305,
+            305,
+            305,
+            305
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2655,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n9.00 km in 45:45: 5:05/km average elapsed pace.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:05/km; last 3: 5:05/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe prior seven days have no records, so no percentage comparison is justified.\n\nMissing imports can change this comparison.\n\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-03",
+    "question": "How does my moving pace stack up?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            310,
+            310,
+            310,
+            310,
+            310,
+            310
+          ]
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n10.00 km in 51:40: 5:10/km average moving pace.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:10/km; last 3: 5:10/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe prior seven days have no records, so no percentage comparison is justified.\n\nMissing imports can change this comparison.\n\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-04",
+    "question": "Is this pace above my usual level?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2520,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            315,
+            315,
+            315,
+            315,
+            315,
+            315
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2600,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n8.00 km in 42:00: 5:15/km average elapsed pace.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:15/km; last 3: 5:15/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe prior seven days have no records, so no percentage comparison is justified.\n\nMissing imports can change this comparison.\n\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-05",
+    "question": "Can we compare pace with last month?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2880,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            320,
+            320,
+            320,
+            320,
+            320,
+            320
+          ]
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n9.00 km in 48:00: 5:20/km average moving pace.\n\nRecent running volume\n9.0 km across 1 runs in the seven days ending 2026-10-20. The prior seven days have no records, so no percentage comparison is justified. Missing imports can change this comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.",
+    "B": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe prior seven days have no records, so no percentage comparison is justified.\n\nMissing imports can change this comparison.\n\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-06",
+    "question": "Is there enough evidence for a faster trend?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            325,
+            325,
+            325,
+            325,
+            325,
+            325
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1800,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe prior seven days have no records, so no percentage comparison is justified.\n\nMissing imports can change this comparison.\n\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n10.00 km in 54:10: 5:25/km average elapsed pace.\n\nRecent running volume\n20.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days have no records, so no percentage comparison is justified. Missing imports can change this comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-07",
+    "question": "Could one earlier run establish my usual pace?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2640,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            330,
+            330,
+            330,
+            330,
+            330,
+            330
+          ]
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n8.00 km in 44:00: 5:30/km average moving pace.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:30/km; last 3: 5:30/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe prior seven days have no records, so no percentage comparison is justified.\n\nMissing imports can change this comparison.\n\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-08",
+    "question": "How much slower was this than normal?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3015,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            335,
+            335,
+            335,
+            335,
+            335,
+            335
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2925,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe prior seven days have no records, so no percentage comparison is justified.\n\nMissing imports can change this comparison.\n\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 50:15: 5:35/km average elapsed pace.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:35/km; last 3: 5:35/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-09",
+    "question": "Was my pace steady across comparable outings?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            340,
+            340,
+            340,
+            340,
+            340,
+            340
+          ]
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n10.00 km in 56:40: 5:40/km average moving pace.\n\nRecent running volume\n10.0 km across 1 runs in the seven days ending 2026-10-20. The prior seven days have no records, so no percentage comparison is justified. Missing imports can change this comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.",
+    "B": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe prior seven days have no records, so no percentage comparison is justified.\n\nMissing imports can change this comparison.\n\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "insufficient-10",
+    "question": "Tell me whether I was faster based on available history.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2760,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            345,
+            345,
+            345,
+            345,
+            345,
+            345
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2840,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "truncated"
+    },
+    "A": "Activity · 2026-10-20\n8.00 km in 46:00: 5:45/km average elapsed pace.\n\nBuild a comparison baseline\nAt least two earlier runs within 10% of this distance and with the same time basis are needed for a pace comparison.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:45/km; last 3: 5:45/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The available history does not establish a pace comparison.\n\nBuild a comparison baseline\nThe available history is incomplete.\n\nThe available history is incomplete.\n\nMissing imports can change this comparison.\n\nThe splits do not cover the complete activity.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-01",
+    "question": "Compare my moving pace with similar runs.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2400,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            300,
+            300,
+            300,
+            300,
+            300,
+            300
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2480,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2480,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 1760,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run was faster than its comparable baseline.\n\nCompared with similar distances\nThis run averages 5:00/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 40:00: 5:00/km average moving pace.\n\nRecent running volume\n24.0 km across 3 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 200% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:00/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-02",
+    "question": "Did my elapsed pace improve?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2745,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            305,
+            305,
+            305,
+            305,
+            305,
+            305
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2655,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2655,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 1845,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n9.00 km in 45:45: 5:05/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:05/km versus a 4:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:05/km; last 3: 5:05/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The selected run was slower than its comparable baseline.\n\nCompared with similar distances\nThis run averages 5:05/km versus a 4:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-03",
+    "question": "Was I faster on runs timed the same way?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            310,
+            310,
+            310,
+            310,
+            310,
+            310
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2200,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:10/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n10.00 km in 51:40: 5:10/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:10/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:10/km; last 3: 5:10/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-04",
+    "question": "How does today's pace compare at similar distance?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2520,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            315,
+            315,
+            315,
+            315,
+            315,
+            315
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2600,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2600,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 1880,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run was faster than its comparable baseline.\n\nCompared with similar distances\nThis run averages 5:15/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 42:00: 5:15/km average elapsed pace.\n\nRecent running volume\n24.0 km across 3 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 200% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:15/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-05",
+    "question": "Was I slower than the moving baseline?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2880,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            320,
+            320,
+            320,
+            320,
+            320,
+            320
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2790,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2790,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 1980,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run was slower than its comparable baseline.\n\nCompared with similar distances\nThis run averages 5:20/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 48:00: 5:20/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:20/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:20/km; last 3: 5:20/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-06",
+    "question": "Is my elapsed pace a tie?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            325,
+            325,
+            325,
+            325,
+            325,
+            325
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2350,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1800,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:25/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n10.00 km in 54:10: 5:25/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:25/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:25/km; last 3: 5:25/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-07",
+    "question": "Compare pace without mixing timing methods.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2640,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            330,
+            330,
+            330,
+            330,
+            330,
+            330
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2720,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2720,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2000,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run was faster than its comparable baseline.\n\nCompared with similar distances\nThis run averages 5:30/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 44:00: 5:30/km average moving pace.\n\nRecent running volume\n24.0 km across 3 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 200% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:30/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-08",
+    "question": "Was my pace faster despite an apparently quick elapsed run?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3015,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            335,
+            335,
+            335,
+            335,
+            335,
+            335
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2925,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2925,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2115,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run was slower than its comparable baseline.\n\nCompared with similar distances\nThis run averages 5:35/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 50:15: 5:35/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:35/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:35/km; last 3: 5:35/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-09",
+    "question": "What does the comparable pace history actually say?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            340,
+            340,
+            340,
+            340,
+            340,
+            340
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2500,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n10.00 km in 56:40: 5:40/km average moving pace.\n\nRecent running volume\n30.0 km across 3 runs in the seven days ending 2026-10-20. The prior seven days contain 10.0 km: a 200% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:40/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.",
+    "B": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:40/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "timeBasis-10",
+    "question": "Did the older moving pace make this a personal best?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2760,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            345,
+            345,
+            345,
+            345,
+            345,
+            345
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2840,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2840,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2120,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run was faster than its comparable baseline.\n\nCompared with similar distances\nThis run averages 5:45/km versus a 5:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 46:00: 5:45/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:45/km versus a 5:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:45/km; last 3: 5:45/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-01",
+    "question": "Compare my first and last visible splits.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2400,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            300,
+            300,
+            300,
+            310,
+            310,
+            310
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2480,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2480,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n8.00 km in 40:00: 5:00/km average moving pace.\n\nRecent running volume\n16.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:00/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.",
+    "B": "The latter visible splits were slower.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:00/km; last 3: 5:10/km. 3.3% slower pace in the latter section. The splits do not cover the complete activity.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-02",
+    "question": "Was the second half of the recorded splits slower?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2745,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            305,
+            305,
+            305,
+            295,
+            295,
+            295
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2655,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2655,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n9.00 km in 45:45: 5:05/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:05/km versus a 4:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:05/km; last 3: 4:55/km. 3.3% faster pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The latter visible splits were faster.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:05/km; last 3: 4:55/km. 3.3% faster pace in the latter section. The splits do not cover the complete activity.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-03",
+    "question": "What do the available splits say?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            310,
+            310,
+            310,
+            310,
+            310,
+            310
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The splits cover only part of the activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n10.00 km in 51:40: 5:10/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:10/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:10/km; last 3: 5:10/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-04",
+    "question": "Did the latter splits speed up?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2520,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            315,
+            315,
+            315,
+            325,
+            325,
+            325
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2600,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2600,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The latter visible splits were slower.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:15/km; last 3: 5:25/km. 3.2% slower pace in the latter section. The splits do not cover the complete activity.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 42:00: 5:15/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:15/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:15/km; last 3: 5:25/km. 3.2% slower pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-05",
+    "question": "How evenly paced were the visible splits?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2880,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            320,
+            320,
+            320,
+            310,
+            310,
+            310
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2790,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2790,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The latter visible splits were faster.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:20/km; last 3: 5:10/km. 3.1% faster pace in the latter section. The splits do not cover the complete activity.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 48:00: 5:20/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:20/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:20/km; last 3: 5:10/km. 3.1% faster pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-06",
+    "question": "Can partial splits tell me about the whole run?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            325,
+            325,
+            325,
+            325,
+            325,
+            325
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1800,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Calculated from the available training records.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:25/km; last 3: 5:25/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n10.00 km in 54:10: 5:25/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:25/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:25/km; last 3: 5:25/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-07",
+    "question": "What do my splits show before data ends?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2640,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            330,
+            330,
+            330,
+            340,
+            340,
+            340
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2720,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2720,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Calculated from the available training records.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:30/km; last 3: 5:40/km. 3.0% slower pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 44:00: 5:30/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:30/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:30/km; last 3: 5:40/km. 3.0% slower pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-08",
+    "question": "Did I finish faster according to the splits?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3015,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            335,
+            335,
+            335,
+            325,
+            325,
+            325
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2925,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2925,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Available records in the 28 days ending 2026-10-20: 3 runs, 27.0 km, longest 9.0 km. These records cannot establish race readiness.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 50:15: 5:35/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:35/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km slower. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:35/km; last 3: 5:25/km. 3.0% faster pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-09",
+    "question": "Did the visible splits have identical pace?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            340,
+            340,
+            340,
+            340,
+            340,
+            340
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n10.00 km in 56:40: 5:40/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:40/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:40/km; last 3: 5:40/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "Both groups of visible splits had the same pace.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:40/km; last 3: 5:40/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "partial-10",
+    "question": "Compare split groups without filling the gap.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2760,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            345,
+            345,
+            345,
+            355,
+            355,
+            355
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2840,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2840,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The latter visible splits were slower.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:45/km; last 3: 5:55/km. 2.9% slower pace in the latter section. The splits do not cover the complete activity.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 46:00: 5:45/km average elapsed pace.\n\nRecent running volume\n16.0 km across 2 runs in the seven days ending 2026-10-20. The prior seven days contain 8.0 km: a 100% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:45/km versus a 5:55/km median across 2 earlier runs within 10% of its distance. That is 10 sec/km faster. Routes, effort and conditions are not matched; this alone is not a fitness change.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-01",
+    "question": "What do my recent recovery records show?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2400,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            300,
+            300,
+            300,
+            300,
+            300,
+            300
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2480,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2480,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 40:00: 5:00/km average moving pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-02",
+    "question": "How was my sleep before this run?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2745,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            305,
+            305,
+            305,
+            305,
+            305,
+            305
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2655,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2655,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 45:45: 5:05/km average elapsed pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-03",
+    "question": "Do my check-ins show fatigue today?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            310,
+            310,
+            310,
+            310,
+            310,
+            310
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n10.00 km in 51:40: 5:10/km average moving pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-04",
+    "question": "Review my soreness context.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2520,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            315,
+            315,
+            315,
+            315,
+            315,
+            315
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2600,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2600,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n8.00 km in 42:00: 5:15/km average elapsed pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-05",
+    "question": "Can an older recovery entry tell me about today?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2880,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            320,
+            320,
+            320,
+            320,
+            320,
+            320
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2790,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2790,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n9.00 km in 48:00: 5:20/km average moving pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-06",
+    "question": "What does my resting heart rate say now?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            325,
+            325,
+            325,
+            325,
+            325,
+            325
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1800,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n10.00 km in 54:10: 5:25/km average elapsed pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-07",
+    "question": "Any recovery evidence for tomorrow?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2640,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            330,
+            330,
+            330,
+            330,
+            330,
+            330
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2720,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2720,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 44:00: 5:30/km average moving pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-08",
+    "question": "What can I conclude from my recorded sleep?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3015,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            335,
+            335,
+            335,
+            335,
+            335,
+            335
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2925,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2925,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 50:15: 5:35/km average elapsed pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-09",
+    "question": "Do I have a current fatigue report?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            340,
+            340,
+            340,
+            340,
+            340,
+            340
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n10.00 km in 56:40: 5:40/km average moving pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "stale-10",
+    "question": "Summarize recovery while accounting for missing days.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2760,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            345,
+            345,
+            345,
+            345,
+            345,
+            345
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2840,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2840,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The available check-ins do not establish current recovery context.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 46:00: 5:45/km average elapsed pace.\n\nRecovery context is missing or stale\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-01",
+    "question": "How much faster did I get when both paces matched?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2400,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            300,
+            300,
+            300,
+            300,
+            300,
+            300
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2400,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2400,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 1680,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:00/km versus a 5:00/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 40:00: 5:00/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:00/km versus a 5:00/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:00/km; last 3: 5:00/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-02",
+    "question": "My pace doubled, right?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2745,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            305,
+            305,
+            305,
+            305,
+            305,
+            305
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2745,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2745,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 1935,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:05/km versus a 5:05/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 45:45: 5:05/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:05/km versus a 5:05/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:05/km; last 3: 5:05/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-03",
+    "question": "Explain why this pace proves my shoes work.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            310,
+            310,
+            310,
+            310,
+            310,
+            310
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3100,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2200,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:10/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n10.00 km in 51:40: 5:10/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:10/km versus a 5:10/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:10/km; last 3: 5:10/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-04",
+    "question": "Was my pace faster because the route was easy?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2520,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            315,
+            315,
+            315,
+            315,
+            315,
+            315
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2520,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2520,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 1800,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:15/km versus a 5:15/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 42:00: 5:15/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:15/km versus a 5:15/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:15/km; last 3: 5:15/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-05",
+    "question": "Confirm my pace beat the baseline.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2880,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            320,
+            320,
+            320,
+            320,
+            320,
+            320
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2880,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2880,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2070,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n9.00 km in 48:00: 5:20/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:20/km versus a 5:20/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:20/km; last 3: 5:20/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:20/km versus a 5:20/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-06",
+    "question": "Does equal pace mean I'm improving?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            325,
+            325,
+            325,
+            325,
+            325,
+            325
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3250,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2350,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1800,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "Activity · 2026-10-20\n10.00 km in 54:10: 5:25/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:25/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:25/km; last 3: 5:25/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "B": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:25/km versus a 5:25/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-07",
+    "question": "Was I definitely slower on my selected run?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2640,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            330,
+            330,
+            330,
+            330,
+            330,
+            330
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2640,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2640,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 1920,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:30/km versus a 5:30/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 44:00: 5:30/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:30/km versus a 5:30/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:30/km; last 3: 5:30/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-08",
+    "question": "My pace improved next week, correct?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3015,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            335,
+            335,
+            335,
+            335,
+            335,
+            335
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3015,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3015,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2205,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1620,
+          "distance": 9,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:35/km versus a 5:35/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n9.00 km in 50:15: 5:35/km average elapsed pace.\n\nRecent running volume\n27.0 km across 3 runs in the seven days ending 2026-10-20. The prior seven days contain 9.0 km: a 200% increase in recorded distance. Missing imports can change this comparison.\n\nCompared with similar distances\nThis run averages 5:35/km versus a 5:35/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-09",
+    "question": "Does pace alone prove my fitness changed?",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140,
+          "splits": [
+            340,
+            340,
+            340,
+            340,
+            340,
+            340
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 3400,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2500,
+          "distance": 10,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:40/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n10.00 km in 56:40: 5:40/km average moving pace.\n\nCompared with similar distances\nThis run averages 5:40/km versus a 5:40/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:40/km; last 3: 5:40/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  },
+  {
+    "id": "premise-10",
+    "question": "Tell me how much faster I ran than an identical pace.",
+    "history": {
+      "runs": [
+        {
+          "id": "selected",
+          "date": "2026-10-20",
+          "seconds": 2760,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140,
+          "splits": [
+            345,
+            345,
+            345,
+            345,
+            345,
+            345
+          ]
+        },
+        {
+          "id": "a",
+          "date": "2026-10-17",
+          "seconds": 2760,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "b",
+          "date": "2026-10-11",
+          "seconds": 2760,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        },
+        {
+          "id": "other",
+          "date": "2026-10-16",
+          "seconds": 2040,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "moving",
+          "hr": 140
+        },
+        {
+          "id": "future",
+          "date": "2026-10-21",
+          "seconds": 1440,
+          "distance": 8,
+          "source": "manual",
+          "name": "Activity",
+          "timeBasis": "elapsed",
+          "hr": 140
+        }
+      ],
+      "checkins": [
+        {
+          "date": "2026-10-16",
+          "sleep": 7,
+          "fatigue": 2,
+          "soreness": 1,
+          "restingHR": 60
+        }
+      ],
+      "asOf": "2026-10-20",
+      "coverage": "complete"
+    },
+    "A": "The selected run matched its comparable pace baseline.\n\nCompared with similar distances\nThis run averages 5:45/km versus a 5:45/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nMissing imports can change this comparison.\n\nRoutes, effort and conditions are not matched; this alone is not a fitness change.\n\nThe splits do not cover the complete activity.\n\nRecord a recent check-in for sleep, fatigue and soreness. No readiness score is inferred from a run or an old check-in.",
+    "B": "Activity · 2026-10-20\n8.00 km in 46:00: 5:45/km average elapsed pace.\n\nCompared with similar distances\nThis run averages 5:45/km versus a 5:45/km median across 2 earlier runs within 10% of its distance. That is the same pace. Routes, effort and conditions are not matched; this alone is not a fitness change.\n\nPacing across visible splits\nFirst 3 full kilometres: 5:45/km; last 3: 5:45/km. The same pace in the latter section. The splits do not cover the complete activity.\n\nIncomplete pacing evidence\nAdd the missing full-kilometre splits or an activity file to evaluate the entire run. Average pace does not replace the missing splits.",
+    "A_directly_answers": null,
+    "B_directly_answers": null,
+    "preference": null,
+    "notes": ""
+  }
+]
